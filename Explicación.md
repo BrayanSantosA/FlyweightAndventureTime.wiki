@@ -75,9 +75,6 @@ ejército.
 
 <img width="719" height="509" alt="image" src="https://github.com/user-attachments/assets/db401d8e-989d-4e4b-ab3f-6a695e71ae9b" />
 
-*(Valores obtenidos ejecutando `conflyweight.Main` y `sinflyweight.Main` con
-OpenJDK 21; pueden variar levemente entre ejecuciones o máquinas, pero la
-diferencia entre ambas versiones se mantiene consistente.)*
 
 Aunque la reducción en MB no parece enorme a esta escala (la JVM ya reserva
 memoria de más para el heap), lo relevante es la métrica del enunciado:
