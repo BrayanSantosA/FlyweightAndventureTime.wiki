@@ -68,8 +68,11 @@ ejército.
 | **Memoria consumida (MB)** | **0** | **3** |
 
 ## Salida en consola sin Flyweight
+
 <img width="716" height="392" alt="image" src="https://github.com/user-attachments/assets/b6e36377-0b40-430b-8154-a730ddeb66a9" />
+
 ## Salida en consola con Flyweight
+
 <img width="719" height="509" alt="image" src="https://github.com/user-attachments/assets/db401d8e-989d-4e4b-ab3f-6a695e71ae9b" />
 
 *(Valores obtenidos ejecutando `conflyweight.Main` y `sinflyweight.Main` con
